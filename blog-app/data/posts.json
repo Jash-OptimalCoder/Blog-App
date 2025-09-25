@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "The Rise of Server-Side Rendering with React",
+    "content": "Server-Side Rendering (SSR) has become a popular way to improve the performance and SEO of modern web applications. By rendering pages on the server before sending them to the client, users get faster load times and search engines can index content more effectively. React’s flexibility makes it an excellent choice for SSR, enabling developers to build dynamic apps that are both performant and SEO-friendly.",
+    "excerpt": "Server-Side Rendering (SSR) has become a popular way to improve the performance and SEO...",
+    "created_at": "2025-09-20T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Why Tailwind CSS is Loved by Developers",
+    "content": "Tailwind CSS has quickly gained popularity because it allows developers to build modern, responsive designs without writing custom CSS from scratch. With its utility-first approach, you can compose beautiful interfaces directly in your markup. Tailwind also provides flexibility and customization options, making it suitable for everything from prototypes to production-ready apps.",
+    "excerpt": "Tailwind CSS has quickly gained popularity because it allows developers to build modern...",
+    "created_at": "2025-09-22T09:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "The Future of AI in Web Development",
+    "content": "Artificial Intelligence is transforming web development in ways we couldn’t imagine a decade ago. From AI-assisted code generation to natural language search within applications, developers are leveraging AI to improve productivity and user experience. In the future, we can expect smarter tools, automated testing, and even AI-driven UI design systems that adapt to user behavior in real-time.",
+    "excerpt": "Artificial Intelligence is transforming web development in ways we couldn’t imagine a decade ago...",
+    "created_at": "2025-09-25T14:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Benefits of Learning JavaScript Early",
+    "content": "JavaScript is one of the most essential programming languages for anyone interested in web development. Learning it early gives developers an edge because it’s used everywhere — from frontend to backend, even mobile apps. With frameworks like React, Vue, and Node.js, JavaScript offers a complete ecosystem for building scalable and interactive applications.",
+    "excerpt": "JavaScript is one of the most essential programming languages for anyone interested in web development...",
+    "created_at": "2025-09-25T14:05:00.000Z"
+  }
+]
